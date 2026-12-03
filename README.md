@@ -1,195 +1,72 @@
-# Hi there 👋, I'm Anubhav Kumar
+# Anubhav Kumar
 
-<div align="center">
+**AI/ML Researcher • Reinforcement Learning & Generative AI Developer • Full-Stack Engineer**
 
-### AI Engineer | Python Developer | Competitive Programmer | Content Creator
+B.Tech in Computer Science & Engineering (Specialization in AI & ML) at **B. P. Mandal College of Engineering, Madhepura, Bihar** · Expected graduation: **2027**.
 
-Building intelligent systems using Machine Learning, Deep Learning, Reinforcement Learning, Generative AI, NLP, and LLMs.
+Former **Research Assistant Intern at IIT Patna** (June–July 2025), working on reinforcement learning for UAV navigation, data collection, and energy/Age of Information (AoI) optimization.
 
-</div>
-
----
-
-## 🚀 About Me
-
-- 🐍 Python Developer with a strong focus on AI and Machine Learning
-- 🤖 Building AI-powered applications using LLMs, RAG, NLP, and Generative AI
-- 🧠 Working on Machine Learning, Deep Learning, and Reinforcement Learning projects
-- 📊 Passionate about Data Science and Model Development
-- 📱 Flutter Developer for Cross-Platform Mobile Applications
-- ☁️ Familiar with Google Cloud Platform (GCP)
-- ⚡ Competitive Programmer and Problem Solver
-- 🎥 Content Creator sharing knowledge on AI, Programming, and Technology
+[GitHub](https://github.com/anu-bhav-18) · [LinkedIn](https://www.linkedin.com/in/anubhav-kumar-088b002a4) · Kaggle: add profile URL · LeetCode: add profile URL · Email: add contact address
 
 ---
 
-## 🛠️ Tech Stack
+## Core Research & Technical Focus
 
-### Programming Languages
+| Area | Focus |
+|---|---|
+| **Reinforcement Learning & Autonomous Systems** | MDP formulation; DQN, DDPG, PPO, TD3, SAC, and Multi-Agent RL (MARL); Graph Attention Networks; diffusion-based trajectory generation. |
+| **From-Scratch Deep Learning & Generative AI** | Transformers, Liquid Time-Constant (LTC) Neural Networks, DDPMs, and DCGANs implemented from first principles in PyTorch; LoRA/QLoRA fine-tuning with Hugging Face and Diffusers. |
+| **Agentic AI & RAG Systems** | Multi-agent financial workflows, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP) servers and clients, LangChain, and LangGraph. |
+| **Full-Stack & Mobile Engineering** | Production backends with Python, Django, FastAPI, PostgreSQL, Docker, and Linux; cross-platform mobile apps with Flutter and Firebase. |
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,dart,cpp,c" />
-</p>
+## Publications
 
-### Artificial Intelligence & Machine Learning
+| Publication | Link |
+|---|---|
+| IEEE Xplore Publication 1 | [View publication](https://ieeexplore.ieee.org/document/11402400) <!-- Insert exact paper title & year from IEEE Xplore --> |
+| IEEE Xplore Publication 2 | [View publication](https://ieeexplore.ieee.org/document/11401509) <!-- Insert exact paper title & year from IEEE Xplore --> |
+| ScienceDirect Publication | [View publication](https://www.sciencedirect.com/science/article/abs/pii/S1874490726005021) <!-- Insert exact paper title & year from ScienceDirect --> |
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
+## Featured Repositories
 
-- PyTorch
-- TensorFlow
-- Keras
-- Scikit-Learn
-- NLP
-- Generative AI
-- Large Language Models (LLMs)
-- Reinforcement Learning
-- Deep Learning
-- Machine Learning
+### Reinforcement Learning & Neural Architectures (From Scratch)
 
-### Data Science & Analytics
+| Project | Overview |
+|---|---|
+| [UAV Path & Energy Optimization with RL](https://github.com/anu-bhav-18/UAV-path-enegry-optimization-RL) | MDP formulation and RL benchmarking (DQN, DDPG, PPO, TD3, SAC) for UAV trajectory, energy, and AoI optimization. |
+| [Transformer From Scratch](https://github.com/anu-bhav-18/TransformerFromScratch) | Pure PyTorch implementation of scaled dot-product self-attention, multi-head attention, positional encoding, and encoder-decoder layers. |
+| [Translation Model with Transformer](https://github.com/anu-bhav-18/Translation_model_transformer) | Sequence-to-sequence neural machine translation built with custom Transformer components. |
+| [Liquid Time-Constant (LTC) Model](https://github.com/anu-bhav-18/liquid_time_constant_model) | Continuous-time ODE-based neural network implementation in PyTorch. |
 
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Data Visualization
-- Statistical Analysis
+### Generative AI, Diffusion & Computer Vision
 
-### Backend Development
+| Project | Overview |
+|---|---|
+| [DDPM Implementation](https://github.com/anu-bhav-18/DDPM) | Denoising Diffusion Probabilistic Model built from scratch in PyTorch with U-Net noise prediction and reverse sampling. |
+| [Text-to-Image Fine-Tuning](https://github.com/anu-bhav-18/text_to_image_finetune) | Conditional U-Net and diffusion model fine-tuning workflows. |
+| [Audio Data Analysis & Signal Processing](https://github.com/anu-bhav-18/Audio-Data-Intro) | Feature extraction, spectral analysis, and audio ML pipelines. |
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi" />
-</p>
+### Agentic AI, RAG & Full-Stack Applications
 
-- FastAPI
-- REST APIs
-- AI Service Deployment
+| Project | Overview |
+|---|---|
+| [Agents for Indian Stock Market Analysis](https://github.com/anu-bhav-18/agents_4_indian_stock_market) | Multi-agent LLM workflow for querying and analyzing Indian equity market data. |
+| [Repository Q&A CLI](https://github.com/anu-bhav-18/repo_q_a_cli) | Command-line RAG tool for indexing codebases and answering developer queries. |
+| [Basic RAG Application](https://github.com/anu-bhav-18/Basic-RAG-Application) | End-to-end document retrieval and grounded LLM response pipeline. |
+| [Career Buddy App](https://github.com/anu-bhav-18/career-buddy-app) · [AI Travel Planning App](https://github.com/anu-bhav-18/AI-Travel--Planning-App) | Full-stack AI-powered mobile and web applications. |
 
-### Mobile App Development
+## Technical Stack
 
-<p>
-<img src="https://skillicons.dev/icons?i=flutter" />
-</p>
+| Group | Technologies |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
+| **ML & DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) · NumPy · Pandas |
+| **GenAI & Agents** | Hugging Face · Diffusers · LangChain · LangGraph · MCP · LoRA/QLoRA |
+| **Backend, Mobile & Infra** | Django · FastAPI · Flutter · PostgreSQL · Firebase · Docker · Linux · Git |
 
-- Flutter
-- Cross-Platform Development
+## Experience & Credentials
 
-### Cloud & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=gcp,git,github,vscode,linux" />
-</p>
-
-- Google Cloud Platform (Basic)
-- Git & GitHub
-- Linux
-- VS Code
-- Android Studio
-- Pycharm
-- Colab
-
----
-
-## 🏆 Competitive Programming
-
-I actively solve Data Structures & Algorithms problems and participate in coding challenges.
-
-### HackerRank Profile
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank)](https://www.hackerrank.com/anubhav_18)
-
-### Areas of Interest
-
-- Data Structures & Algorithms
-- Dynamic Programming
-- Graph Algorithms
-- Competitive Programming
-- Problem Solving
-
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anu-bhav-18&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=anu-bhav-18&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anu-bhav-18&layout=compact&theme=tokyonight)
-
----
-
-## 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=anu-bhav-18)
-
----
-
-## 🔥 Featured Domains
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Reinforcement Learning
-- Generative AI
-- Natural Language Processing
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI Systems
-- MLOps
-- Data Science
-- Mobile Application Development
-
----
-
-## 🎥 Content Creation
-
-I create educational content on:
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Python Programming
-- Competitive Programming
-- Software Development
-
-### YouTube Channel
-
-[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@Anubhav18343)
-
----
-
-## 🌐 Connect With Me
-
-### LinkedIn
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/anubhav-kumar-088b002a4)
-
-### HackerRank
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank)](https://www.hackerrank.com/anubhav_18)
-
-### GitHub
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/anu-bhav-18)
-
-### YouTube
-
-[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube)]([YOUR_YOUTUBE_LINK](https://www.youtube.com/@Anubhav18343))
-
----
-
-## 💡 Current Focus
-
-- Building AI Agents and Agentic Workflows
-- Fine-Tuning Large Language Models
-- RAG Applications
-- Reinforcement Learning Research
-- Generative AI Products
-- AI-Powered Mobile Applications
-- Open Source Contributions
-
----
-
-⭐ If you like my work, consider following my GitHub profile and checking out my repositories!
+- **Research Assistant Intern — IIT Patna** (June–July 2025): RL-based UAV path planning, data harvesting, and AoI/energy optimization.
+- **Flutter Developer Intern — Appsthilaz Technologies Pvt. Ltd.**: Built multi-role mobile applications from scratch with Flutter, a Python backend, and Firebase.
+- **Industrial Training — SBPDCL, Electric Supply Division, Buxar** (Oct–Nov 2026): Exposure to digital power distribution systems, smart metering, and revenue operations.
+- **Certifications & Honors:** NPTEL Cloud Computing, NPTEL Edge Computing, NTSE, NMMS, PSTSE, and State-level Kho-Kho selection.
