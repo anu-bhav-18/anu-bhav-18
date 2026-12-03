@@ -1,72 +1,84 @@
+<div align="center">
+
 # Anubhav Kumar
 
-**AI/ML Researcher • Reinforcement Learning & Generative AI Developer • Full-Stack Engineer**
+`AI/ML Researcher` · `Reinforcement Learning & Generative AI` · `Full-Stack Engineer`
 
-B.Tech in Computer Science & Engineering (Specialization in AI & ML) at **B. P. Mandal College of Engineering, Madhepura, Bihar** · Expected graduation: **2027**.
+[![GitHub](https://img.shields.io/badge/GitHub-anu--bhav--18-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anu-bhav-18)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anubhav-kumar-088b002a4)
+[![Kaggle](https://img.shields.io/badge/Kaggle-anubhvkumar47-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/anubhvkumar47)
+[![LeetCode](https://img.shields.io/badge/LeetCode-anu__bhav__18-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anu_bhav_18/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-anubhav__18-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/anubhav_18)
+[![Email](https://img.shields.io/badge/Email-anubhav.k.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anubhav.k.dev@gmail.com)
 
-Former **Research Assistant Intern at IIT Patna** (June–July 2025), working on reinforcement learning for UAV navigation, data collection, and energy/Age of Information (AoI) optimization.
-
-[GitHub](https://github.com/anu-bhav-18) · [LinkedIn](https://www.linkedin.com/in/anubhav-kumar-088b002a4) · [Kaggle](https://www.kaggle.com/anubhvkumar47) · [HackerRank](https://www.hackerrank.com/profile/anubhav_18) · [LeetCode](https://leetcode.com/u/anu_bhav_18/) · [Email](mailto:anubhav.k.dev@gmail.com)
+</div>
 
 ---
 
-## Core Research & Technical Focus
+🎓 **B.Tech CSE (AI & ML), Class of 2027** — B. P. Mandal College of Engineering, Madhepura, Bihar  
+🔬 **Former Research Assistant Intern @ IIT Patna** (Jun–Jul 2025) — RL for UAV navigation, data harvesting, energy & AoI optimization  
+⚡ **Industrial Training @ SBPDCL Buxar** (Oct–Nov 2026) · 📱 **Flutter Intern @ Appsthilaz Technologies**
 
-| Area | Focus |
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Core & Deep Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+### GenAI, Agents & RL
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+`Diffusers` · `LangGraph` · `MCP` · `LoRA / QLoRA` · `DQN / DDPG / PPO / SAC / TD3` · `MARL`
+
+### Backend, Mobile & DevOps
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+---
+
+## 📄 Publications
+
+| 📄 Paper | 🔗 Link |
 |---|---|
-| **Reinforcement Learning & Autonomous Systems** | MDP formulation; DQN, DDPG, PPO, TD3, SAC, and Multi-Agent RL (MARL); Graph Attention Networks; diffusion-based trajectory generation. |
-| **From-Scratch Deep Learning & Generative AI** | Transformers, Liquid Time-Constant (LTC) Neural Networks, DDPMs, and DCGANs implemented from first principles in PyTorch; LoRA/QLoRA fine-tuning with Hugging Face and Diffusers. |
-| **Agentic AI & RAG Systems** | Multi-agent financial workflows, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP) servers and clients, LangChain, and LangGraph. |
-| **Full-Stack & Mobile Engineering** | Production backends with Python, Django, FastAPI, PostgreSQL, Docker, and Linux; cross-platform mobile apps with Flutter and Firebase. |
+| **ScienceDirect** `MAGDM-TD3: diffusion-aware multi-agent reinforcement learning for digital twin-enabled multi-UAV IoT systems` | [ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S1874490726005021) |
+| **IEEE Xplore #1** `Skin Cancer Detection and Classification Using Swin Transformer and YOLOv8` | [IEEE Xplore](https://ieeexplore.ieee.org/document/11402400) |
+| **IEEE Xplore #2** `Efficient Resource Allocation Prediction for B5G Network Slicing Using Attention Based LSTM-DDPG` | [IEEE Xplore](https://ieeexplore.ieee.org/document/11401509) |
 
-## Publications
 
-| Publication | Link |
-|---|---|
-| IEEE Xplore Publication 1 | [View publication](https://ieeexplore.ieee.org/document/11402400) <!-- Insert exact paper title & year from IEEE Xplore --> |
-| IEEE Xplore Publication 2 | [View publication](https://ieeexplore.ieee.org/document/11401509) <!-- Insert exact paper title & year from IEEE Xplore --> |
-| ScienceDirect Publication | [View publication](https://www.sciencedirect.com/science/article/abs/pii/S1874490726005021) <!-- Insert exact paper title & year from ScienceDirect --> |
+---
 
-## Featured Repositories
+## 🚀 Featured Work
 
-### Reinforcement Learning & Neural Architectures (From Scratch)
+| 🤖 RL & From-Scratch Models | 🎨 Diffusion & Audio | 🧠 Agents, RAG & Apps |
+| :--- | :--- | :--- |
+| 🚁 [**UAV Path & Energy RL**](https://github.com/anu-bhav-18/UAV-path-enegry-optimization-RL)<br>MDP & RL benchmarks (DQN, DDPG, PPO, TD3, SAC) for UAV energy & AoI | 🌊 [**DDPM from Scratch**](https://github.com/anu-bhav-18/DDPM)<br>Denoising diffusion & U-Net noise sampling in PyTorch | 📈 [**Indian Stock Market Agents**](https://github.com/anu-bhav-18/agents_4_indian_stock_market)<br>Multi-agent LLM analysis for Indian equities |
+| 🔀 [**Transformer from Scratch**](https://github.com/anu-bhav-18/TransformerFromScratch)<br>Self-attention, multi-head & positional encoding in PyTorch | 🖼️ [**Text-to-Image Fine-Tuning**](https://github.com/anu-bhav-18/text_to_image_finetune)<br>Conditional U-Net & diffusion model fine-tuning | 💻 [**Repo Q&A CLI**](https://github.com/anu-bhav-18/repo_q_a_cli)<br>CLI RAG assistant for querying codebases |
+| 🌐 [**Transformer Translation**](https://github.com/anu-bhav-18/Translation_model_transformer)<br>Seq2seq neural machine translation | 🎧 [**Audio Data Intro**](https://github.com/anu-bhav-18/Audio-Data-Intro)<br>Spectral features & audio ML workflows | 📚 [**Basic RAG App**](https://github.com/anu-bhav-18/Basic-RAG-Application) · 🧭 [**AI Travel App**](https://github.com/anu-bhav-18/AI-Travel--Planning-App)<br>🎯 [**Career Buddy App**](https://github.com/anu-bhav-18/career-buddy-app) |
+| ⏱️ [**Liquid Time-Constant Net**](https://github.com/anu-bhav-18/liquid_time_constant_model)<br>Continuous-time ODE neural network in PyTorch | | |
 
-| Project | Overview |
-|---|---|
-| [UAV Path & Energy Optimization with RL](https://github.com/anu-bhav-18/UAV-path-enegry-optimization-RL) | MDP formulation and RL benchmarking (DQN, DDPG, PPO, TD3, SAC) for UAV trajectory, energy, and AoI optimization. |
-| [Transformer From Scratch](https://github.com/anu-bhav-18/TransformerFromScratch) | Pure PyTorch implementation of scaled dot-product self-attention, multi-head attention, positional encoding, and encoder-decoder layers. |
-| [Translation Model with Transformer](https://github.com/anu-bhav-18/Translation_model_transformer) | Sequence-to-sequence neural machine translation built with custom Transformer components. |
-| [Liquid Time-Constant (LTC) Model](https://github.com/anu-bhav-18/liquid_time_constant_model) | Continuous-time ODE-based neural network implementation in PyTorch. |
+---
 
-### Generative AI, Diffusion & Computer Vision
+## 🏆 Highlights & Credentials
 
-| Project | Overview |
-|---|---|
-| [DDPM Implementation](https://github.com/anu-bhav-18/DDPM) | Denoising Diffusion Probabilistic Model built from scratch in PyTorch with U-Net noise prediction and reverse sampling. |
-| [Text-to-Image Fine-Tuning](https://github.com/anu-bhav-18/text_to_image_finetune) | Conditional U-Net and diffusion model fine-tuning workflows. |
-| [Audio Data Analysis & Signal Processing](https://github.com/anu-bhav-18/Audio-Data-Intro) | Feature extraction, spectral analysis, and audio ML pipelines. |
-
-### Agentic AI, RAG & Full-Stack Applications
-
-| Project | Overview |
-|---|---|
-| [Agents for Indian Stock Market Analysis](https://github.com/anu-bhav-18/agents_4_indian_stock_market) | Multi-agent LLM workflow for querying and analyzing Indian equity market data. |
-| [Repository Q&A CLI](https://github.com/anu-bhav-18/repo_q_a_cli) | Command-line RAG tool for indexing codebases and answering developer queries. |
-| [Basic RAG Application](https://github.com/anu-bhav-18/Basic-RAG-Application) | End-to-end document retrieval and grounded LLM response pipeline. |
-| [Career Buddy App](https://github.com/anu-bhav-18/career-buddy-app) · [AI Travel Planning App](https://github.com/anu-bhav-18/AI-Travel--Planning-App) | Full-stack AI-powered mobile and web applications. |
-
-## Technical Stack
-
-| Group | Technologies |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **ML & DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) · NumPy · Pandas |
-| **GenAI & Agents** | Hugging Face · Diffusers · LangChain · LangGraph · MCP · LoRA/QLoRA |
-| **Backend, Mobile & Infra** | Django · FastAPI · Flutter · PostgreSQL · Firebase · Docker · Linux · Git |
-
-## Experience & Credentials
-
-- **Research Assistant Intern — IIT Patna** (June–July 2025): RL-based UAV path planning, data harvesting, and AoI/energy optimization.
-- **Flutter Developer Intern — Appsthilaz Technologies Pvt. Ltd.**: Built multi-role mobile applications from scratch with Flutter, a Python backend, and Firebase.
-- **Industrial Training — SBPDCL, Electric Supply Division, Buxar** (Oct–Nov 2026): Exposure to digital power distribution systems, smart metering, and revenue operations.
-- **Certifications & Honors:** NPTEL Cloud Computing, NPTEL Edge Computing, NTSE, NMMS, PSTSE, and State-level Kho-Kho selection.
+🏅 **NPTEL:** Cloud Computing · Edge Computing  
+🌟 **Scholarships & Honors:** NTSE · NMMS · PSTSE · State-Level Kho-Kho Selection
