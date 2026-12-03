@@ -81,4 +81,4 @@
 ## 🏆 Highlights & Credentials
 
 🏅 **NPTEL:** Cloud Computing · Edge Computing  
-🌟 **Scholarships & Honors:** NTSE · NMMS · PSTSE · State-Level Kho-Kho Selection
+🌟 **Scholarships & Honors:** NTSE · NMMS · PSTSE 
