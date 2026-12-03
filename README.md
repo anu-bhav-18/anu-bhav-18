@@ -6,7 +6,7 @@ B.Tech in Computer Science & Engineering (Specialization in AI & ML) at **B. P. 
 
 Former **Research Assistant Intern at IIT Patna** (June–July 2025), working on reinforcement learning for UAV navigation, data collection, and energy/Age of Information (AoI) optimization.
 
-[GitHub](https://github.com/anu-bhav-18) · [LinkedIn](https://www.linkedin.com/in/anubhav-kumar-088b002a4) · [Kaggle](https://www.kaggle.com/anubhvkumar47) · [HackerRank](https://www.hackerrank.com/profile/anubhav_18) · [LeetCode](https://leetcode.com/u/anu_bhav_18/) · Email: add contact address
+[GitHub](https://github.com/anu-bhav-18) · [LinkedIn](https://www.linkedin.com/in/anubhav-kumar-088b002a4) · [Kaggle](https://www.kaggle.com/anubhvkumar47) · [HackerRank](https://www.hackerrank.com/profile/anubhav_18) · [LeetCode](https://leetcode.com/u/anu_bhav_18/) · [Email](mailto:anubhav.k.dev@gmail.com)
 
 ---
 
